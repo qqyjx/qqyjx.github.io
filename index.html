@@ -258,7 +258,7 @@ html[lang="en"] [data-zh]{display:none}
     </div>
   </div>
   <div class="stats">
-    <div class="stat"><div class="v">5</div><div class="l"><span data-zh>CCF A 一作录用</span><span data-en>first-author CCF-A papers</span></div></div>
+    <div class="stat"><div class="v">7</div><div class="l"><span data-zh>CCF A 一作录用</span><span data-en>first-author CCF-A papers</span></div></div>
     <div class="stat"><div class="v">10+</div><div class="l"><span data-zh>顶级会议 / 期刊录用</span><span data-en>top-venue papers accepted</span></div></div>
     <div class="stat"><div class="v">×2</div><div class="l"><span data-zh>国家奖学金（博士 · 本科）</span><span data-en>National Scholarship</span></div></div>
     <div class="stat"><div class="v">10+</div><div class="l"><span data-zh>发明专利</span><span data-en>invention patents</span></div></div>
@@ -284,6 +284,16 @@ html[lang="en"] [data-zh]{display:none}
   <div class="sec-h"><span class="idx">01</span><h2><span data-zh>论文</span><span data-en>Publications</span></h2><span class="ln"></span></div>
 
   <div class="publist">
+    <div class="pub"><div class="pt">From Trial-and-Error to Experiment Design: Optimal Diagnostic Strategies for LLM Agents via Counterfactual Reinforcement Learning</div>
+      <div class="pv"><span class="tag fa"><span data-zh>一作</span><span data-en>1st author</span></span><span class="tag ccfa">CCF A</span><span class="vn">AAAI 2027</span><span class="tag dir"><span data-zh>智能体强化学习 · 信用分配</span><span data-en>Agentic RL · credit assignment</span></span></div>
+      <div class="fr"><span class="lb"><span data-zh>问题</span><span data-en>Problem</span></span><span><span data-zh>多步 LLM 智能体做强化学习时，回合结束才有奖励，分不清是哪一步起了作用。现有的逐步估计要么另训一个过程奖励模型，要么用独立重跑的轨迹，把动作的作用和轨迹之间的偶然差别混在一起。</span><span data-en>RL for multi-step LLM agents gets a reward only at the end of an episode, which does not say which step mattered. Existing step-level estimates need a trained process reward model, or use independent rollouts that mix the effect of an action with chance differences between trajectories.</span></span></div>
+      <div class="fr"><span class="lb"><span data-zh>方法</span><span data-en>Approach</span></span><span><span data-zh>我们把每个诊断动作看成一次实验。在智能体拿不准的那一步保存环境状态，换一个动作重放，用两条轨迹的结果差作为这一步的优势来训练（CAPO）。我们证明这个优势里有一项是信息增益，所以训练会偏向最能区分故障原因的动作。另建了 OpsArena 基准（15 种微服务架构、1,080 个故障场景）。</span><span data-en>We treat each diagnostic action as an experiment. At a step where the agent is uncertain, we checkpoint the environment, replay it with another action, and train on the outcome difference as the advantage of that step (CAPO). We prove that this advantage contains an information-gain term, so training favours the actions that best separate candidate root causes. We also built the OpsArena benchmark (15 microservice architectures, 1,080 fault scenarios).</span></span></div>
+    </div>
+    <div class="pub"><div class="pt">GAVEL: Training-Free Grounding-Aware Reranking for Hallucination Mitigation in Frozen VLMs</div>
+      <div class="pv"><span class="tag fa"><span data-zh>一作</span><span data-en>1st author</span></span><span class="tag ccfa">CCF A</span><span class="vn">AAAI 2027</span><span class="tag dir"><span data-zh>VLM 幻觉 · 免训练</span><span data-en>VLM hallucination · training-free</span></span></div>
+      <div class="fr"><span class="lb"><span data-zh>问题</span><span data-en>Problem</span></span><span><span data-zh>视觉语言模型会说出图里没有的物体和属性。改解码过程的方法要读模型内部，用不到只开放接口的模型上；按奖励挑答案的方法要标注或另训奖励模型；多次采样取多数的方法不看图，多数答案本身可能就是幻觉。</span><span data-en>Vision-language models state objects and attributes that the image does not show. Decoding-time fixes need the internals of the model and cannot wrap an API-only model; reward-guided selection needs annotations or a trained reward model; majority voting over samples ignores the image, so the majority can itself be a hallucination.</span></span></div>
+      <div class="fr"><span class="lb"><span data-zh>方法</span><span data-en>Approach</span></span><span><span data-zh>GAVEL 不训练，也不读模型内部。它让冻结的模型采样多个回答，用现成的开放词表检测器查每个提到的物体在不在图里，再加上 CLIP 的图文一致度，返回与图像冲突最少的回答。论文还报告一个负结果：先按多数投票选出一组回答再打分，在是非题上不起作用。</span><span data-en>GAVEL needs no training and no access to model internals. It samples several answers from a frozen model, checks each mentioned object with an off-the-shelf open-vocabulary detector, adds CLIP image-text agreement, and returns the answer that conflicts least with the image. The paper also reports a negative result: choosing the majority cluster before scoring has no effect on yes/no benchmarks.</span></span></div>
+    </div>
     <div class="pub"><div class="pt">Plan-Retrieve-Verify: An LLM-Driven Framework for Long-Video Audio-Visual Evidence Reasoning</div>
       <div class="pv"><span class="tag fa"><span data-zh>一作</span><span data-en>1st author</span></span><span class="tag ccfa">CCF A</span><span class="vn">ACM MM 2026</span><span class="tag dir"><span data-zh>工具调用智能体 · 过程监督</span><span data-en>Tool-use agent · process supervision</span></span><a href="papers/PRV-ACMMM2026.pdf" target="_blank" rel="noopener">PDF ↗</a><a href="https://doi.org/10.1145/3767308.3836283" target="_blank" rel="noopener">DOI ↗</a><a href="https://github.com/qqyjx/PRV-demo" target="_blank" rel="noopener">Code ↗</a></div>
       <div class="fr"><span class="lb"><span data-zh>问题</span><span data-en>Problem</span></span><span><span data-zh>长视频问答的证据分散在画面、语音和环境音里，往往要找好几轮。现有方法只检索一次就回答，也不检查证据能否支持答案。</span><span data-en>Evidence in long-video QA is spread over frames, speech and ambient sound, and often takes several rounds to find. Existing methods retrieve once and answer without checking that the evidence supports the answer.</span></span></div>
@@ -347,6 +357,7 @@ html[lang="en"] [data-zh]{display:none}
 <section class="sec" id="news"><div class="wrap">
   <div class="sec-h"><span class="idx">04</span><h2><span data-zh>动态</span><span data-en>News</span></h2><span class="ln"></span></div>
   <div class="news">
+    <div class="n"><span class="d">2026.12.01</span><span><span data-zh><b>AAAI 2027</b> 录用 2 篇一作论文：<b>CAPO</b> 与 <b>GAVEL</b>。</span><span data-en>Two first-author papers accepted at <b>AAAI 2027</b>: <b>CAPO</b> and <b>GAVEL</b>.</span></span></div>
     <div class="n"><span class="d">2026.11.10–14</span><span><span class="up" data-zh>即将</span><span class="up" data-en>Upcoming</span><span data-zh><b>ACM MM 2026</b>（巴西·里约热内卢）：展示一作论文 <b>Plan-Retrieve-Verify</b> 与 <b>ProgV-Trace</b>。</span><span data-en><b>ACM MM 2026</b> (Rio de Janeiro, Brazil): presenting first-author papers <b>Plan-Retrieve-Verify</b> and <b>ProgV-Trace</b>.</span></span></div>
     <div class="n"><span class="d">2026.10.12–16</span><span><span class="up" data-zh>即将</span><span class="up" data-en>Upcoming</span><span data-zh><b>ASE 2026</b>（德国·慕尼黑）：线上视频报告 <b>CodeFault</b>。</span><span data-en><b>ASE 2026</b> (Munich, Germany): online video presentation of <b>CodeFault</b>.</span></span></div>
     <div class="n"><span class="d">2026.10.07</span><span><span data-zh><b>CodeFault</b> 正式发表于 <b>ASE 2026</b> 会议论文集（ACM 数字图书馆，pp. 2101–2113）。</span><span data-en><b>CodeFault</b> published in the <b>ASE 2026</b> proceedings (ACM Digital Library, pp. 2101–2113).</span></span></div>
@@ -498,7 +509,7 @@ html[lang="en"] [data-zh]{display:none}
   <p><span data-zh>面向大模型大厂的研究 / 算法实习岗位，欢迎来信。</span><span data-en>Looking for research / algorithm internships at leading LLM labs. Feel free to reach out.</span></p>
   <a class="btn primary" id="mailBtn2"><span data-zh>给我发邮件</span><span data-en>Email me</span></a>
   <div class="mailbox" id="mailText2">yifanxiao24 [at] gmail [dot] com</div>
-  <div class="foot-note">© 2026 <span data-zh>肖逸凡 Yifan Xiao · 论文状态更新于 2026 年 11 月。</span><span data-en>Yifan Xiao · Publication status as of November 2026.</span></div>
+  <div class="foot-note">© 2026 <span data-zh>肖逸凡 Yifan Xiao · 论文状态更新于 2026 年 12 月。</span><span data-en>Yifan Xiao · Publication status as of December 2026.</span></div>
 </div></footer>
 
 <script>
