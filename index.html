@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>肖逸凡 Yifan Xiao · LLMs &amp; World Models</title>
-<meta name="description" content="肖逸凡 Yifan Xiao — 北京大学计算机软件博士生，研究大语言模型（LLM）与世界模型：基座模型的预训练、后训练与评测，世界模型，智能体强化学习与递归自我改进（RSI）；ASE / KDD / ICFP / UAI / ACM MM 等顶会与期刊论文。">
+<title>肖逸凡 Yifan Xiao · LLMs &amp; Agentic RL</title>
+<meta name="description" content="肖逸凡 Yifan Xiao — 北京大学计算机软件博士生，研究大语言模型（LLM）与智能体强化学习：基座模型的预训练、后训练与评测，智能体强化学习与递归自我改进（RSI）；ASE / KDD / ICFP / UAI / ACM MM 等顶会与期刊论文。">
 <link rel="canonical" href="https://qqyjx.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230D1421'/%3E%3Ctext x='32' y='42' font-size='26' text-anchor='middle' fill='%234CC6E8' font-family='Consolas,monospace' font-weight='bold'%3EYX%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -245,12 +245,11 @@ html[lang="en"] [data-zh]{display:none}
         <span data-en><b>Ph.D. Student</b>, Computer Software, <b>Peking University</b></span>
       </div>
       <div class="focus">
-        <div class="focus-h"><span class="k"><span data-zh>研究方向</span><span data-en>Research focus</span></span><b>LLMs · World Models</b></div>
-        <div class="focus-sub"><span data-zh>大语言模型的预训练与后训练；供智能体规划用的世界模型。</span><span data-en>Pre-training and post-training of large language models; world models for agent planning.</span></div>
+        <div class="focus-h"><span class="k"><span data-zh>研究方向</span><span data-en>Research focus</span></span><b>LLMs · Agentic RL</b></div>
+        <div class="focus-sub"><span data-zh>大语言模型的预训练与后训练；智能体强化学习。</span><span data-en>Pre-training and post-training of large language models; agentic reinforcement learning.</span></div>
         <div class="focus-pills">
           <span>LLM</span>
           <span><span data-zh>基座模型</span><span data-en>Foundation Models</span></span>
-          <span><span data-zh>世界模型</span><span data-en>World Models</span></span>
           <span>Agentic RL</span>
           <span><span data-zh>递归自我改进 (RSI)</span><span data-en>Recursive Self-Improvement</span></span>
         </div>
@@ -348,9 +347,8 @@ html[lang="en"] [data-zh]{display:none}
   <div class="sec-h"><span class="idx">03</span><h2><span data-zh>研究方向</span><span data-en>Research Focus</span></h2><span class="ln"></span></div>
   <div class="pillars">
     <div class="pillar"><div class="ic">01</div><h3><span data-zh>大语言模型（LLM）</span><span data-en>Large Language Models</span></h3><p><span data-zh>基座模型怎么训练：预训练用什么数据和目标，后训练怎么做监督微调和强化学习，训完怎么评测。也做基于 LLM 的智能体。</span><span data-en>How foundation models are trained: what data and objectives to pre-train on, how to post-train with supervised fine-tuning and RL, and how to evaluate the result. I also build LLM-based agents.</span></p></div>
-    <div class="pillar"><div class="ic">02</div><h3><span data-zh>世界模型</span><span data-en>World Models</span></h3><p><span data-zh>训练大规模的世界模型，让智能体先在模型里推演再行动，并用世界模型检查智能体的输出。</span><span data-en>Training world models at scale, letting agents plan inside the model before they act, and using the world model to check an agent's output.</span></p></div>
-    <div class="pillar"><div class="ic">03</div><h3><span data-zh>智能体强化学习与后训练</span><span data-en>Agentic RL &amp; Post-training</span></h3><p><span data-zh>在多步工具调用和多轮交互里，功劳该记到哪一步；过程奖励和验证器什么时候可信。主要用 GRPO、PPO 和带可验证奖励的强化学习。</span><span data-en>In multi-step tool use and multi-turn interaction: which step should get the credit, and when process rewards and verifiers can be trusted. I work mainly with GRPO, PPO and RL with verifiable rewards.</span></p></div>
-    <div class="pillar"><div class="ic">04</div><h3><span data-zh>递归自我改进（RSI）</span><span data-en>Recursive Self-Improvement (RSI)</span></h3><p><span data-zh>智能体从自己的运行记录里总结经验，通过验证的经验拿去做后训练，得到更强的策略，然后重复这个过程。</span><span data-en>An agent extracts experience from its own runs. Experience that passes verification goes into post-training, which gives a better policy, and the cycle repeats.</span></p></div>
+    <div class="pillar"><div class="ic">02</div><h3><span data-zh>智能体强化学习与后训练</span><span data-en>Agentic RL &amp; Post-training</span></h3><p><span data-zh>在多步工具调用和多轮交互里，功劳该记到哪一步；过程奖励和验证器什么时候可信。主要用 GRPO、PPO 和带可验证奖励的强化学习。</span><span data-en>In multi-step tool use and multi-turn interaction: which step should get the credit, and when process rewards and verifiers can be trusted. I work mainly with GRPO, PPO and RL with verifiable rewards.</span></p></div>
+    <div class="pillar"><div class="ic">03</div><h3><span data-zh>递归自我改进（RSI）</span><span data-en>Recursive Self-Improvement (RSI)</span></h3><p><span data-zh>智能体从自己的运行记录里总结经验，通过验证的经验拿去做后训练，得到更强的策略，然后重复这个过程。</span><span data-en>An agent extracts experience from its own runs. Experience that passes verification goes into post-training, which gives a better policy, and the cycle repeats.</span></p></div>
   </div>
 </div></section>
 
@@ -505,7 +503,7 @@ html[lang="en"] [data-zh]{display:none}
 </div></section>
 
 <footer><div class="wrap">
-  <h3><span data-zh>欢迎交流 LLM / 世界模型 / 智能体方向的实习与合作</span><span data-en>Open to internships &amp; collaboration on LLMs, world models and agents</span></h3>
+  <h3><span data-zh>欢迎交流 LLM / 智能体方向的实习与合作</span><span data-en>Open to internships &amp; collaboration on LLMs and agents</span></h3>
   <p><span data-zh>面向大模型大厂的研究 / 算法实习岗位，欢迎来信。</span><span data-en>Looking for research / algorithm internships at leading LLM labs. Feel free to reach out.</span></p>
   <a class="btn primary" id="mailBtn2"><span data-zh>给我发邮件</span><span data-en>Email me</span></a>
   <div class="mailbox" id="mailText2">yifanxiao24 [at] gmail [dot] com</div>
