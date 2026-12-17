@@ -176,6 +176,7 @@ section{position:relative;z-index:1}
 
 /* 荣誉 */
 .honors{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}
+#service .honors{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
 .honor{display:flex;gap:10px;align-items:baseline;font-size:14px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:12px 14px}
 .honor .st{color:var(--acc);font-family:var(--mono);font-size:12px;flex:none}
 
@@ -229,6 +230,7 @@ html[lang="en"] [data-zh]{display:none}
     <a href="#oss"><span data-zh>开源</span><span data-en>open source</span></a>
     <a href="#skills"><span data-zh>技能</span><span data-en>skills</span></a>
     <a href="#honors"><span data-zh>荣誉</span><span data-en>honors</span></a>
+    <a href="#service"><span data-zh>服务</span><span data-en>service</span></a>
   </nav>
   <div class="lang">
     <button id="enBtn" class="on" onclick="setLang('en')">EN</button>
@@ -502,6 +504,13 @@ html[lang="en"] [data-zh]{display:none}
     <div class="honor"><span class="st">▸</span><span><span data-zh>教育部产学合作协同育人项目立项（国家级，2022，项目负责人）</span><span data-en>MoE Industry-University Collaborative Education Program — national grant (2022, principal investigator)</span></span></div>
     <div class="honor"><span class="st">▸</span><span><span data-zh>山东大学校长奖学金（单项）提名 — 校级最高荣誉</span><span data-en>SDU President's Scholarship nomination — highest university honor</span></span></div>
     <div class="honor"><span class="st">▸</span><span><span data-zh>北京大学学术创新奖 · 北京大学社会工作奖</span><span data-en>PKU Academic Innovation Award · PKU Social Work Award</span></span></div>
+  </div>
+</div></section>
+
+<section class="sec alt" id="service"><div class="wrap">
+  <div class="sec-h"><span class="idx">09</span><h2><span data-zh>学术服务</span><span data-en>Academic Service</span></h2><span class="ln"></span></div>
+  <div class="honors">
+    <div class="honor"><span class="st">▸</span><span><span data-zh>UAI 等国际学术会议审稿人</span><span data-en>Reviewer for international conferences, including UAI</span></span></div>
   </div>
 </div></section>
 
