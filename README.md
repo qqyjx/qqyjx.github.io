@@ -1,6 +1,6 @@
 # qqyjx.github.io
 
-Personal academic homepage of **Yifan Xiao (肖逸凡)** — Ph.D. student in Computer Software at Peking University, working on AI Alignment and large language models.
+Personal academic homepage of **Yifan Xiao (肖逸凡)** — Ph.D. student in Computer Software at Peking University, working on LLM post-training and agentic RL.
 
 🔗 **Live:** https://qqyjx.github.io
 
