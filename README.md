@@ -1,6 +1,6 @@
 # qqyjx.github.io
 
-Personal academic homepage of **Yifan Xiao (肖逸凡)** — Ph.D. student in Computer Software at Peking University, working on LLM post-training and agentic RL.
+Personal academic homepage of **Yifan Xiao (肖逸凡)** — Ph.D. student in Computer Software at Peking University, working on LLMs, evaluation and interpretability, and agentic RL.
 
 🔗 **Live:** https://qqyjx.github.io
 

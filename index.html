@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>肖逸凡 Yifan Xiao · LLM Post-Training &amp; Agentic RL</title>
-<meta name="description" content="肖逸凡 Yifan Xiao — 北京大学计算机软件博士生，研究大语言模型（LLM）后训练与智能体强化学习：强化学习、奖励与验证器、训练数据与评测，递归自我改进（RSI）；ICLR / AAAI / KDD / ACM MM / ASE / ICFP / UAI 等顶会与期刊论文。">
+<title>肖逸凡 Yifan Xiao · LLMs, Evals &amp; Interpretability, Agentic RL</title>
+<meta name="description" content="肖逸凡 Yifan Xiao — 北京大学计算机软件博士生，研究大语言模型（LLM）、评测和可解释性、智能体强化学习（Agentic RL）；ICLR / AAAI / KDD / ACM MM / ASE / ICFP / UAI 等顶会与期刊论文。">
 <link rel="canonical" href="https://qqyjx.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230D1421'/%3E%3Ctext x='32' y='42' font-size='26' text-anchor='middle' fill='%234CC6E8' font-family='Consolas,monospace' font-weight='bold'%3EYX%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -248,13 +248,14 @@ html[lang="en"] [data-zh]{display:none}
         <span data-en><b>Ph.D. Student</b>, Computer Software, <b>Peking University</b></span>
       </div>
       <div class="focus">
-        <div class="focus-h"><span class="k"><span data-zh>研究方向</span><span data-en>Research focus</span></span><b>LLM Post-Training · Agentic RL</b></div>
-        <div class="focus-sub"><span data-zh>LLM 后训练：强化学习、奖励与验证器、训练数据与评测；智能体强化学习。</span><span data-en>LLM post-training: reinforcement learning, rewards and verifiers, training data and evaluation; agentic reinforcement learning.</span></div>
+        <div class="focus-h"><span class="k"><span data-zh>研究方向</span><span data-en>Research focus</span></span><b><span data-zh>大模型 · 评测和可解释性 · Agentic RL</span><span data-en>LLMs · Evals &amp; Interpretability · Agentic RL</span></b></div>
+        <div class="focus-sub"><span data-zh>后训练、奖励与验证器；评测的噪声与漏洞、LLM 解释的检验；多步智能体任务的信用分配。</span><span data-en>Post-training, rewards and verifiers; evaluation noise and grading flaws, checks of LLM explanations; credit assignment in multi-step agent tasks.</span></div>
         <div class="focus-pills">
           <span>LLM</span>
           <span><span data-zh>后训练</span><span data-en>Post-training</span></span>
+          <span><span data-zh>评测</span><span data-en>Evals</span></span>
+          <span><span data-zh>可解释性</span><span data-en>Interpretability</span></span>
           <span>Agentic RL</span>
-          <span><span data-zh>奖励与验证器</span><span data-en>Rewards &amp; Verifiers</span></span>
           <span><span data-zh>递归自我改进 (RSI)</span><span data-en>Recursive Self-Improvement</span></span>
         </div>
       </div>
@@ -355,10 +356,9 @@ html[lang="en"] [data-zh]{display:none}
 <section class="sec alt" id="research"><div class="wrap">
   <div class="sec-h"><span class="idx">03</span><h2><span data-zh>研究方向</span><span data-en>Research Focus</span></h2><span class="ln"></span></div>
   <div class="pillars">
-    <div class="pillar"><div class="ic">01</div><h3><span data-zh>LLM 后训练与强化学习</span><span data-en>LLM Post-training &amp; RL</span></h3><p><span data-zh>用 SFT 和强化学习训练 LLM 和 LLM 智能体，主要用 GRPO、PPO 和带可验证奖励的强化学习（RLVR）。多步任务到回合结束才有奖励，我研究功劳该记给哪一步：CAPO 在关键步骤换一个动作重放，用结果差来训练。</span><span data-en>Training LLMs and LLM agents with SFT and RL, mainly GRPO, PPO and RL with verifiable rewards (RLVR). In multi-step tasks the reward arrives only at the end of an episode, so I study which step earned it: CAPO replays a key step with another action and trains on the outcome difference.</span></p></div>
-    <div class="pillar"><div class="ic">02</div><h3><span data-zh>奖励、验证器与训练数据</span><span data-en>Rewards, Verifiers &amp; Training Data</span></h3><p><span data-zh>强化学习学到什么，取决于奖励和标签可不可靠。LLM 打的标签经校准门控后才收下，错误率有有限样本上限（CALM-TS）；扰动工具调用轨迹，给规划、选工具和验证这几步造训练标签（PRV）；审计 SWE-bench、HumanEval 等 10 个开源 RL 环境和评测框架的打分代码，找出不做任务也能拿分的漏洞。</span><span data-en>What RL learns depends on whether its rewards and labels can be trusted. LLM-produced labels pass a calibrated gate whose accepted labels have a finite-sample error bound (CALM-TS); perturbed tool-call trajectories give training labels for the planning, tool-choice and verification steps (PRV); an audit of the scoring code in 10 open-source RL environments and eval harnesses, including SWE-bench and HumanEval, found ways to score without doing the task.</span></p></div>
-    <div class="pillar"><div class="ic">03</div><h3><span data-zh>评测与实验工具</span><span data-en>Evals &amp; Experiment Tooling</span></h3><p><span data-zh>比较 RLVR 模型和基座时，先测评测自身的噪声，差异超过噪声才下结论（ICLR 2027）。没有唯一正确答案的输出，按证据打分：对视觉语言模型的自由回答，GAVEL 逐个核对其中提到的物体是否真在图中。自建 ScholarForge：多个智能体跑实验、回填结果、做模拟审稿，用于 40 多个论文仓库，论文里的每个数字都能追到运行产物。</span><span data-en>When an RLVR model is compared with its base, the noise of the evaluation is measured first, and only a difference above it counts (ICLR 2027). Outputs with no single right answer are scored against evidence: for free-form answers of a vision-language model, GAVEL checks every object the answer mentions against the image. I built ScholarForge, in which agents run experiments, fill in results and run mock reviews across 40+ paper repositories; every number in a paper traces to a run output.</span></p></div>
-    <div class="pillar"><div class="ic">04</div><h3><span data-zh>递归自我改进（RSI）</span><span data-en>Recursive Self-Improvement (RSI)</span></h3><p><span data-zh>智能体从自己的运行记录里总结经验，通过验证的经验拿去做后训练，得到更强的策略，然后重复这个过程。</span><span data-en>An agent extracts experience from its own runs. Experience that passes verification goes into post-training, which gives a better policy, and the cycle repeats.</span></p></div>
+    <div class="pillar"><div class="ic">01</div><h3><span data-zh>大模型</span><span data-en>Large Language Models</span></h3><p><span data-zh>用 SFT 和强化学习做 LLM 后训练，主要用 GRPO、PPO 和带可验证奖励的强化学习（RLVR）。强化学习学到什么，取决于奖励和标签可不可靠：LLM 打的标签经校准门控后才收下，错误率有有限样本上限（CALM-TS）。</span><span data-en>Post-training LLMs with SFT and RL, mainly GRPO, PPO and RL with verifiable rewards (RLVR). What RL learns depends on whether its rewards and labels can be trusted: LLM-produced labels pass a calibrated gate whose accepted labels have a finite-sample error bound (CALM-TS).</span></p></div>
+    <div class="pillar"><div class="ic">02</div><h3><span data-zh>评测和可解释性</span><span data-en>Evals &amp; Interpretability</span></h3><p><span data-zh>比较 RLVR 模型和基座时，先测评测自身的噪声，差异超过噪声才下结论（ICLR 2027）。对视觉语言模型的自由回答，GAVEL 逐个核对其中提到的物体是否真在图中。审计 SWE-bench、HumanEval 等 10 个开源 RL 环境和评测框架的打分代码，找出不做任务也能拿分的漏洞。ARGUS 把 LLM 给出的解释转成论辩框架，检验它能不能支撑答案；新证据推翻解释时，用代价最小的改动修复。</span><span data-en>When an RLVR model is compared with its base, the noise of the evaluation is measured first, and only a difference above it counts (ICLR 2027). For free-form answers of a vision-language model, GAVEL checks every object the answer mentions against the image. An audit of the scoring code in 10 open-source RL environments and eval harnesses, including SWE-bench and HumanEval, found ways to score without doing the task. ARGUS turns an LLM explanation into an argumentation framework and checks whether it supports the answer; when new evidence overturns the explanation, ARGUS finds the minimum-cost repair.</span></p></div>
+    <div class="pillar"><div class="ic">03</div><h3><span data-zh>Agentic RL</span><span data-en>Agentic RL</span></h3><p><span data-zh>用强化学习训练分多步完成任务的 LLM 智能体。奖励到回合结束才有，我研究功劳该记给哪一步：CAPO 在关键步骤换一个动作重放，用结果差来训练。PRV 扰动工具调用轨迹，给规划、选工具和验证这几步造训练标签。另一个方向是递归自我改进（RSI）：智能体从自己的运行记录里总结经验，通过验证的经验拿去做后训练，得到更强的策略，然后重复这个过程。</span><span data-en>Training LLM agents with RL on multi-step tasks. The reward arrives only at the end of an episode, so I study which step earned it: CAPO replays a key step with another action and trains on the outcome difference. PRV perturbs tool-call trajectories to make training labels for the planning, tool-choice and verification steps. I also work on recursive self-improvement (RSI): an agent extracts experience from its own runs, experience that passes verification goes into post-training, which gives a better policy, and the cycle repeats.</span></p></div>
   </div>
 </div></section>
 
@@ -521,7 +521,7 @@ html[lang="en"] [data-zh]{display:none}
 </div></section>
 
 <footer><div class="wrap">
-  <h3><span data-zh>欢迎交流 LLM 后训练与智能体强化学习方向的实习与合作</span><span data-en>Open to internships &amp; collaboration on LLM post-training and agentic RL</span></h3>
+  <h3><span data-zh>欢迎交流大模型、评测和可解释性、Agentic RL 方向的实习与合作</span><span data-en>Open to internships &amp; collaboration on LLMs, evals &amp; interpretability, and agentic RL</span></h3>
   <p><span data-zh>面向大模型大厂的研究 / 算法实习岗位，欢迎来信。</span><span data-en>Looking for research / algorithm internships at leading LLM labs. Feel free to reach out.</span></p>
   <a class="btn primary" id="mailBtn2"><span data-zh>给我发邮件</span><span data-en>Email me</span></a>
   <div class="mailbox" id="mailText2">yifanxiao24 [at] gmail [dot] com</div>
