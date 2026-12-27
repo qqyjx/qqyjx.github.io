@@ -221,7 +221,7 @@ footer .go a:not(.btn){color:#fff}
         <h1 class="wide"><span data-zh>肖逸凡<span class="alt">Yifan Xiao</span></span><span data-en>Yifan Xiao<span class="alt">肖逸凡</span></span></h1>
       </div>
       <p class="role"><span data-zh>北京大学计算机软件博士研究生</span><span data-en>Ph.D. student in Computer Software, Peking University</span></p>
-      <p class="say"><span data-zh>录用论文 <b>14 篇</b>，其中 CCF A 一作 <b>8 篇</b>（含共同一作 1 篇），发明专利 <b>10+ 项</b>。博士和本科阶段都获得<b>国家奖学金</b>。</span><span data-en><b>14</b> accepted papers, <b>8</b> of them first-author at CCF-A venues (1 as co-first author), and <b>10+</b> invention patents. <b>National Scholarship</b> as both a doctoral student and an undergraduate.</span></p>
+      <p class="say"><span data-zh>录用论文 <b>14 篇</b>，其中 CCF A 一作 <b>8 篇</b>（含共同一作 2 篇），发明专利 <b>10+ 项</b>。博士和本科阶段都获得<b>国家奖学金</b>。</span><span data-en><b>14</b> accepted papers, <b>8</b> of them first-author at CCF-A venues (2 as co-first author), and <b>10+</b> invention patents. <b>National Scholarship</b> as both a doctoral student and an undergraduate.</span></p>
       <p class="go"><a class="btn mailto" href="#contact"><span data-zh>联系我</span><span data-en>Email me</span></a>
         <a href="https://github.com/qqyjx" target="_blank" rel="noopener">GitHub</a>
         <a href="https://scholar.google.com/citations?user=82mpnjEAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
@@ -232,7 +232,7 @@ footer .go a:not(.btn){color:#fff}
   </div>
   <div class="wrap"><div class="dirs" id="research">
       <div class="dir"><button type="button" aria-pressed="true"><span data-zh>大模型</span><span data-en>LLMs</span></button>
-        <div><p><span data-zh>用 SFT 和强化学习做后训练，主要用 GRPO、PPO 和带可验证奖励的强化学习（RLVR）。强化学习学到什么，取决于奖励和标签可不可靠，所以 LLM 打的标签要先过一道校准门控，收下的标签错误率有上限。</span><span data-en>Post-training with SFT and RL, mainly GRPO, PPO and RL with verifiable rewards (RLVR). What RL learns depends on whether its rewards and labels can be trusted, so LLM-produced labels first pass a calibrated gate, and accepted labels have a bounded error rate.</span></p><p class="cap"><span data-zh>图：<a href="#p-calm">CALM-TS，KDD 2026</a></span><span data-en>Figure: <a href="#p-calm">CALM-TS, KDD 2026</a></span></p></div></div>
+        <div><p><span data-zh>用 SFT 和强化学习做后训练，主要用 GRPO、PPO 和带可验证奖励的强化学习（RLVR）。强化学习学到什么，取决于奖励和标签可不可靠，所以 LLM 打的标签要先过一道校准门控，收下的标签错误率有上限。</span><span data-en>Post-training with SFT and RL, mainly GRPO, PPO and RL with verifiable rewards (RLVR). What RL learns depends on whether its rewards and labels can be trusted, so LLM-produced labels first pass a calibrated gate, and accepted labels have a bounded error rate.</span></p><p class="cap"><span data-zh>示意图：训练中模型回答的奖励分布，越靠前训练越久。</span><span data-en>Schematic: how rewards spread over the model’s answers. Nearer lines are later in training.</span></p></div></div>
       <div class="dir"><button type="button" aria-pressed="false"><span data-zh>评测和可解释性</span><span data-en>Evals and interpretability</span></button>
         <div><p><span data-zh>比较两个模型时，先测评测自身的噪声，差异超过噪声才下结论。逐个核对回答里提到的物体是否真在图中（GAVEL），检验 LLM 的解释能不能支撑答案（ARGUS），也审计开源评测的打分漏洞。</span><span data-en>Before comparing two models, I measure the noise of the evaluation itself; only a gap above it counts. GAVEL checks every object an answer mentions against the image, ARGUS checks whether an LLM explanation supports its answer, and I audit open-source graders for scoring flaws.</span></p><p class="cap"><span data-zh>图：<a href="#p-rlvr">ICLR 2027</a>。曲线形状是示意，10 次和 48 次是论文实测。</span><span data-en>Figure: <a href="#p-rlvr">ICLR 2027</a>. Curve shapes are schematic; 10 and 48 are measured in the paper.</span></p></div></div>
       <div class="dir"><button type="button" aria-pressed="false"><span data-zh>Agentic RL</span><span data-en>Agentic RL</span></button>
@@ -249,7 +249,7 @@ footer .go a:not(.btn){color:#fff}
       <div><h3>Judging RLVR Boundary Comparisons Against Their Own Measured Noise</h3>
       <p class="au"><b>Yifan Xiao</b>, Yu Huang</p>
       <p class="sum"><span data-zh>比较 RLVR 模型和基座的推理边界：先测重复采样的噪声底，差异超过它才下结论。</span><span data-en>Compares RLVR models with their base: a gap counts only when it exceeds the measured sampling noise.</span></p>
-      <p class="facts"><span class="t me"><span data-zh>一作</span><span data-en>1st author</span></span><span class="t">CCF A</span><a href="papers/JudgingRLVR-ICLR2027.pdf" target="_blank" rel="noopener">PDF</a><a href="https://openreview.net/forum?id=fnMHUImLl3" target="_blank" rel="noopener">OpenReview</a></p>
+      <p class="facts"><span class="t me"><span data-zh>一作</span><span data-en>1st author</span></span><span class="t">CCF A</span><a href="https://openreview.net/forum?id=fnMHUImLl3" target="_blank" rel="noopener">OpenReview</a></p>
       <details><summary><span data-zh>问题和方法</span><span data-en>Problem and approach</span></summary><dl>
         <dt><span data-zh>问题</span><span data-en>Problem</span></dt><dd><span data-zh>RLVR（带可验证奖励的强化学习）能不能扩展基座模型的推理边界，已发表的结论互相矛盾。各篇的模型、采样温度和打分规则都不同，看不出分歧来自训练还是来自评测。</span><span data-en>Published work disagrees on whether RL with verifiable rewards (RLVR) expands the reasoning boundary of a base model. The studies use different models, sampling temperatures and scoring rules, so it is unclear whether the disagreement comes from training or from evaluation.</span></dd>
         <dt><span data-zh>方法</span><span data-en>Approach</span></dt><dd><span data-zh>同一对模型、同一批题、同一套打分规则，只把采样温度从 0.6 调到 1.0，基座追上 RLVR 模型所需的采样次数就从 10 变成 48。所以我们先测出相同设置下重复采样时结果自身的波动（噪声底），差异超过它才下结论，否则判为“无法判断”。</span><span data-en>With the model pair, problems and scoring rule fixed, raising only the sampling temperature from 0.6 to 1.0 moves the number of samples the base model needs to catch up from 10 to 48. We therefore first measure how much a result varies when the same setting is sampled again (the noise floor). A difference counts only when it exceeds that floor; otherwise the verdict is “unjudgeable”.</span></dd>
@@ -282,7 +282,7 @@ footer .go a:not(.btn){color:#fff}
       <div><h3>Plan-Retrieve-Verify: An LLM-Driven Framework for Long-Video Audio-Visual Evidence Reasoning</h3>
       <p class="au"><b>Yifan Xiao</b>*, Dexuan Xu*, Shijie Li, Yu Huang</p>
       <p class="sum"><span data-zh>长视频问答智能体：先定计划，再调用工具检索，最后核对证据；证据不足就拒绝回答。</span><span data-en>A long-video QA agent that plans, retrieves with tools, then checks the evidence, and declines to answer when it is missing.</span></p>
-      <p class="facts"><span class="t me"><span data-zh>一作</span><span data-en>1st author</span></span><span class="t">CCF A</span><a href="papers/PRV-ACMMM2026.pdf" target="_blank" rel="noopener">PDF</a><a href="https://doi.org/10.1145/3767308.3836283" target="_blank" rel="noopener">DOI</a><a href="https://github.com/qqyjx/PRV-demo" target="_blank" rel="noopener">Code</a></p>
+      <p class="facts"><span class="t me"><span data-zh>共同一作</span><span data-en>Co-first author</span></span><span class="t">CCF A</span><a href="papers/PRV-ACMMM2026.pdf" target="_blank" rel="noopener">PDF</a><a href="https://doi.org/10.1145/3767308.3836283" target="_blank" rel="noopener">DOI</a><a href="https://github.com/qqyjx/PRV-demo" target="_blank" rel="noopener">Code</a></p>
       <details><summary><span data-zh>问题和方法</span><span data-en>Problem and approach</span></summary><dl>
         <dt><span data-zh>问题</span><span data-en>Problem</span></dt><dd><span data-zh>长视频问答的证据分散在画面、语音和环境音里，往往要找好几轮。现有方法只检索一次就回答，也不检查证据能否支持答案。</span><span data-en>Evidence in long-video QA is spread over frames, speech and ambient sound, and often takes several rounds to find. Existing methods retrieve once and answer without checking that the evidence supports the answer.</span></dd>
         <dt><span data-zh>方法</span><span data-en>Approach</span></dt><dd><span data-zh>我们让 LLM 先定计划，再调用工具检索，最后核对证据；证据不足或互相矛盾时拒绝回答。训练时对工具调用轨迹做 5 类扰动，直接监督规划、选工具和验证这几步。</span><span data-en>Our LLM controller plans first, calls tools to retrieve, and then checks the evidence. It declines to answer when the evidence is missing or contradictory. For training, we perturb the tool-call trajectories in five ways and supervise the planning, tool-choice and verification steps directly.</span></dd>
@@ -395,7 +395,7 @@ footer .go a:not(.btn){color:#fff}
     <div class="row"><div class="side">2026.08.16</div><p><span data-zh>一作论文 <b>CL-LLMOps</b> 被 <b>Applied Soft Computing</b>（JCR Q1 · 中科院 2 区）录用。</span><span data-en>First-author paper <b>CL-LLMOps</b> accepted at <b>Applied Soft Computing</b> (JCR Q1).</span></p></div>
     <div class="row"><div class="side">2026.08.09–13</div><p><span data-zh>在 <b>KDD 2026</b>（韩国·济州）现场报告 <b>CALM-TS</b>。</span><span data-en>Presented <b>CALM-TS</b> at <b>KDD 2026</b> (Jeju, Korea).</span></p></div>
     <div class="row"><div class="side">2026.07</div><p><span data-zh><b>CodeFault</b> 被 <b>ASE 2026</b> 录用。</span><span data-en><b>CodeFault</b> accepted at <b>ASE 2026</b>.</span></p></div>
-    <div class="row"><div class="side">2026.07</div><p><span data-zh><b>ACM MM 2026</b> 录用 3 篇（两篇一作 + 一篇共同一作）。</span><span data-en>Three papers accepted at <b>ACM MM 2026</b> (two first-author, one co-first-author).</span></p></div>
+    <div class="row"><div class="side">2026.07</div><p><span data-zh><b>ACM MM 2026</b> 录用 3 篇（一篇一作 + 两篇共同一作）。</span><span data-en>Three papers accepted at <b>ACM MM 2026</b> (one first-author, two co-first-author).</span></p></div>
     <div class="row"><div class="side">2026.05</div><p><span data-zh><b>RunbookFX</b> 被 <b>ICFP 2026</b> 录用。</span><span data-en><b>RunbookFX</b> accepted at <b>ICFP 2026</b>.</span></p></div>
     </details>
 </div></section>
@@ -536,7 +536,7 @@ setLang(saved==='zh'?'zh':'en');
 }
 
 /* 首屏的图：同一束线，三种读法。
-   0 大模型：同一个问题重复采样，一致的答案过门控（CALM-TS）
+   0 大模型：后训练时回答的奖励分布，后面是训练前，前面是训练后（示意，不是论文数据）
    1 评测：两组重复测量的曲线，交点随采样温度移动（ICLR 2027；10 和 48 是论文实测，曲线形状是示意）
    2 Agentic RL：在检查点换一个动作重放，比较两条轨迹的结果（CAPO） */
 {
@@ -548,19 +548,25 @@ setLang(saved==='zh'?'zh':'en');
   const S=Array.from({length:N},(_,i)=>({a:gauss(),b:rnd(),c:rnd(),d:gauss(),p:rnd()*6.28,q:rnd()*6.28,e:gauss(),i}));
   const ease=x=>x<0?0:x>1?1:x*x*(3-2*x), mix=(a,b,p)=>a+(b-a)*p, clamp=(x,a,b)=>x<a?a:x>b?b:x;
   const COL=[[92,200,255],[255,132,99],[217,235,255]];
+  const mixc=(a,b,p)=>a.map((v,k)=>mix(v,b[k],p));
   let W=0,H=0,box={x:0,y:0,w:1,h:1},small=false;
   let cur=0,prev=0,t0=-9,now=0,born=0,tour=!still,tourAt=0,seen=true,raf=0;
 
   /* ---- 三个场景：返回第 s 条线在 u 处的位置 (0..1)，以及颜色、透明度、画到哪里 ---- */
-  const GATE=.64,GY=[.33,.66,.86,.1];
-  const group=s=>s.i%12<7?0:s.i%12<9?1:s.i%12<11?2:3;
+  /* 每条山脊是训练中某一刻的奖励分布；learn 从 0 到 1 时，前面的山脊跟着往右移 */
+  let learn=1;
+  const RIDGE=2,depth=s=>s.i/(N-RIDGE);
+  const base=t=>.3+.66*t, wide=t=>.8+.2*t;
+  const mu=k=>mix(.26,.76,k), amp=k=>mix(.17,.36,k);
   const llm={
     pos(s,u){
-      const k=group(s),end=k?GATE:1,x=u*end,f=ease(x/.56);
-      let y=.5+(GY[k]-.5)*f+(s.a*.045+Math.sin(x*9+s.p+now*.35)*.012)*f;
-      if(!k&&x>GATE)y=mix(y,GY[0]+s.a*.018,ease((x-GATE)/.3));
-      return[x,y]},
-    look(s){const k=group(s);return k?{c:1,a:.3,e:1}:{c:0,a:.42,e:1}}
+      const t=depth(s),k=ease(Math.min(t,learn)),d=(u-mu(k)-s.a*.006)/mix(.12,.066,k);
+      const h=Math.exp(-d*d/2)*(1+.09*Math.sin(u*34+s.p+now*.5)*s.b)+.022*Math.exp(-Math.pow((u-.3)/.2,2))*(1+Math.sin(u*41+s.q+now*.4));
+      return[.5+(u-.5)*wide(t),base(t)-amp(k)*h]},
+    look(s){
+      if(s.i%RIDGE)return{c:2,a:0,e:1};
+      const k=ease(Math.min(depth(s),learn));
+      return{rgb:k<.5?mixc(COL[1],COL[2],k*2):mixc(COL[2],COL[0],k*2-1),a:mix(.5,.95,depth(s)),e:1}}
   };
   const X10=Math.log(10)/Math.log(512),X48=Math.log(48)/Math.log(512);
   let cross=X10;
@@ -604,14 +610,10 @@ setLang(saved==='zh'?'zh':'en');
 
   const marks=[
     al=>{
-      const[gx]=P(GATE,0),top=box.y+box.h*.02,bot=box.y+box.h*.98,[ox,oy]=P(0,.5);
-      vline(gx,top,bot,'#fff',al*.85);
-      text(T('校准过的门控','Calibrated gate'),gx,top-9,al,'#fff','center',650);
-      dot(ox,oy,4.5,'#fff',al);
-      text(T('同一个问题','One question'),ox,oy+(small?40:48),al,'#fff','left',650);
-      text(T('重复采样','sampled repeatedly'),ox,oy+(small?57:68),al);
-      text(T('答案一致，收下','Agree: accepted'),box.x+box.w,P(0,GY[0])[1]-(small?26:34),al,'#8fdaff','right',650);
-      text(T('不一致，拒标','Disagree: rejected'),gx+12,P(0,.76)[1],al,'#ffa58c','left',650);
+      const[x0,y0]=P(.5+(mu(0)-.5)*wide(0),base(0)-amp(0)),[,y1]=P(0,base(1)),q=al*ease((learn-.75)/.25),low=y1+(small?22:26);
+      text(T('训练前，多数回答拿低分','Before training: most answers score low'),Math.max(x0-(small?60:90),box.x),y0-(small?12:16),al,'#ffb09a','left',650);
+      text(T('奖励越往右越高 →','Higher reward →'),box.x,low,al,'#9dbde6');
+      text(T('训练后，多数回答拿高分','After training: most answers score high'),box.x+box.w,low,q,'#8fdaff','right',650);
     },
     al=>{
       const yb=box.y+box.h*.99,q=.12;
@@ -651,23 +653,34 @@ setLang(saved==='zh'?'zh':'en');
     const st=now-t0;
     if(cur===1||prev===1){const c=((still?3:st)%TOUR);cross=mix(X10,X48,c<4.6?ease((c-2)/1.4):1-ease((c-8)/.9))}
     grow=still?1:cur===2?ease((st-1.2)/2.2):1;
-    g.globalCompositeOperation='lighter';g.lineCap='round';g.lineJoin='round';
+    learn=still?1:cur===0?clamp((st-1.4)/3.6,0,1):learn;
+    g.lineCap='round';g.lineJoin='round';
     const A=scenes[prev],B=scenes[cur];
     for(const s of S){
       const lp=clamp(p*1.35-s.c*.35,0,1),la=A.look(s),lb=B.look(s);
       const al=mix(la.a,lb.a,lp),end=mix(la.e,lb.e,lp)*reveal,n=Math.max(2,Math.round((M-1)*end)+1);
-      const ca=COL[la.c],cb=COL[lb.c],col='rgb('+ca.map((v,k)=>Math.round(mix(v,cb[k],lp)))+')';
+      const ca=la.rgb||COL[la.c],cb=lb.rgb||COL[lb.c],col='rgb('+ca.map((v,k)=>Math.round(mix(v,cb[k],lp)))+')';
       for(let k=0;k<n;k++){
         const u=Math.min(end,k/(M-1));let q=B.pos(s,u);
         if(lp<1){const o=A.pos(s,u);q=[mix(o[0],q[0],lp),mix(o[1],q[1],lp)]}
         const z=P(q[0],q[1]);buf[2*k]=z[0];buf[2*k+1]=z[1];
       }
+      /* 山脊图：前面的山脊挡住后面的 */
+      const hide=s.i%RIDGE?0:(cur===0?lp:0)+(prev===0&&cur!==0?1-lp:0);
+      if(hide>.01){
+        const yb=P(0,base(depth(s)))[1]+2;
+        g.globalCompositeOperation='destination-out';g.globalAlpha=hide*.94;g.beginPath();g.moveTo(buf[0],Math.max(yb,buf[1]));
+        for(let k=0;k<n;k++)g.lineTo(buf[2*k],buf[2*k+1]);
+        g.lineTo(buf[2*n-2],Math.max(yb,buf[2*n-1]));g.fill();
+      }
+      g.globalCompositeOperation='lighter';
+      if(al<.004)continue;
       g.strokeStyle=col;g.globalAlpha=al;g.lineWidth=small?.9:1.1;
       g.beginPath();g.moveTo(buf[0],buf[1]);
       for(let k=1;k<n-1;k++){const mx=(buf[2*k]+buf[2*k+2])/2,my=(buf[2*k+1]+buf[2*k+3])/2;g.quadraticCurveTo(buf[2*k],buf[2*k+1],mx,my)}
       g.lineTo(buf[2*n-2],buf[2*n-1]);g.stroke();
       /* 沿线走的亮点 */
-      if(!still&&s.i%3===0){
+      if(!still&&s.i%3===0&&hide<.5){
         const u=((now*.16+s.b)%1)*(n-1),k=Math.floor(u);
         if(k>0&&k<n-2){g.globalAlpha=Math.min(1,al*2.4);g.lineWidth=small?1.8:2.2;const j=2*k;g.beginPath();g.moveTo((buf[j-2]+buf[j])/2,(buf[j-1]+buf[j+1])/2);g.quadraticCurveTo(buf[j],buf[j+1],(buf[j]+buf[j+2])/2,(buf[j+1]+buf[j+3])/2);g.stroke()}
       }
